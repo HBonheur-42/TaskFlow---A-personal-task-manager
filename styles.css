@@ -145,7 +145,7 @@ body {
 }
 
 .filters button:hover {
-    background-color: #e3f5eb;
+    background-color: #ffedd5;
     color: #F97316;
 }
 
@@ -201,4 +201,32 @@ body {
     .task-input {
         flex-direction: column;
     }
+}
+
+#taskList li.completed span {
+    text-decoration: line-through;
+    color: #999999;
+}
+
+#taskList.show-completed-clean li.completed span {
+    text-decoration: none;
+    color: #222;
+}
+ 
+#taskList button {
+    padding: 7px 12px;
+    margin-left: 8px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#taskList button:first-of-type {
+    background-color: #FFF7ED;
+    color: #F97316;
+}
+
+#taskList button:last-of-type {
+    background-color: #fee2e2;
+    color: #dc2626;
 }
