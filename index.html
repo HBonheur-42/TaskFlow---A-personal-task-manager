@@ -3,7 +3,68 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
     <title>Functional Task manager</title>
   </head>
-  <body></body>
+
+  <body>
+    <div class="container">
+      <aside class="sidebar">
+        <h2>TaskFlow</h2>
+
+        <nav>
+          <a href="#" class="active">My Tasks</a>
+          <a href="#">Today</a>
+          <a href="#">Completed</a>
+        </nav>
+      </aside>
+      <main class="main-content">
+        <header class="header">
+          <div>
+            <h1>My Tasks</h1>
+            <p>Manage your daily activities.</p>
+          </div>
+
+          <div class="profile">
+            <span>Welcome back!</span>
+          </div>
+        </header>
+
+        <section class="statistics">
+          <div class="stat-card">
+            <h3>Total Tasks</h3>
+            <p id="totalTasks">0</p>
+          </div>
+
+          <div class="stat-card">
+            <h3>Completed</h3>
+            <p id="completedTasks">0</p>
+          </div>
+
+          <div class="stat-card">
+            <h3>Pending</h3>
+            <p id="pendingTasks">0</p>
+          </div>
+        </section>
+
+        <section class="task-section">
+          <h2>My Tasks</h2>
+
+          <div class="task-input">
+            <input type="text" id="taskInput" placeholder="Add a new task..." />
+
+            <button id="addTaskBtn">+ Add Task</button>
+          </div>
+          <div class="filters">
+            <button id="allBtn">All</button>
+            <button id="pendingBtn">Pending</button>
+            <button id="completedBtn">Completed</button>
+          </div>
+          <ul id="taskList"></ul>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
 </html>
